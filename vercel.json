@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://vercel.app"
+      "destination": "https://betwise-drab.vercel.app/"
     },
     {
       "source": "/(.*)",
