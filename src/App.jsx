@@ -6,6 +6,7 @@ import Dashboard from './pages/Dashboard.jsx';
 import Records from './pages/Records.jsx';
 import Budget from './pages/Budget.jsx';
 import Risk from './pages/Risk.jsx';
+import Chatbot from './components/Chatbot.jsx';
 import { auth } from './api.js';
 
 function Protected({ children }) {
@@ -45,6 +46,7 @@ export default function App() {
           <Route path="/risk" element={<Protected><Risk /></Protected>} />
         </Routes>
       </main>
+      {auth.user() && <Chatbot />}
     </div>
   );
 }
